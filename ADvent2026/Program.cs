@@ -8,7 +8,7 @@ class MainScreen
     static void Main(string[] args)
     {
         IOpdracht opdracht;
-        opdracht = new Opdracht1_1();
+        opdracht = new Opdracht2_1();
 
         if (opdracht != null)
         {
